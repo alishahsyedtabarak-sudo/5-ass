@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature - Navigation Bar</title>
+
+    <style>
+        * {
+
+            margin: 0;
+            padding: 0;
+
+            box-sizing: border-box;
+
+        }
+
+        body {
+
+
+
+            font-family: Georgia, "Times New Roman", serif;
+        }
+
+
+
+
+        /* Navigation Bar */
+        .navbar {
+            height: 55px;
+
+
+            background-color: #000;
+            display: flex;
+
+            align-items: center;
+        }
+
+        .logo {
+
+            height: 55px;
+            width: 140px;
+            background-color: #4169e1;
+            color: white;
+            display: flex;
+
+            align-items: center;
+            justify-content: center;
+
+
+            font-size: 16px;
+
+            font-weight: bold;
+            letter-spacing: 5px;
+        }
+
+        .nav-links {
+
+            display: flex;
+
+            align-items: center;
+            height: 100%;
+        }
+
+        .nav-links a {
+            color: white;
+
+            text-decoration: none;
+            padding: 20px;
+            font-size: 15px;
+        }
+
+        .nav-links a:hover {
+            background-color: #4169e1;
+        }
+
+        .about {
+            margin-left: auto;
+        }
+
+        .about a {
+
+
+            color: white;
+            text-decoration: none;
+            padding: 20px 25px;
+            font-size: 15px;
+        }
+
+        .about a:hover {
+            
+            background-color: #4169e1;
+        }
+
+        /* Hero Section */
+        .hero {
+            height: calc(100vh - 55px);
+            min-height: 600px;
+
+            background-image:
+                url("https://images.unsplash.com/photo-1500534623283-312aade485b7");
+
+            background-size: cover;
+            background-position: center;
+            position: relative;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        /* Dark overlay */
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.08);
+        }
+
+        .hero-content {
+            position: relative;
+            color: white;
+            margin-top: -30px;
+        }
+
+        .subtitle {
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .title {
+            font-size: 96px;
+            letter-spacing: 18px;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .start-btn {
+            display: inline-block;
+            background-color: #4169e1;
+            color: white;
+            text-decoration: none;
+            padding: 18px 27px;
+            font-size: 17px;
+            font-weight: bold;
+            letter-spacing: 2px;
+        }
+
+        .start-btn:hover {
+            background-color: #3157c7;
+        }
+
+        /* Responsive */
+        @media (max-width: 700px) {
+
+            .logo {
+                width: 110px;
+                font-size: 13px;
+                letter-spacing: 3px;
+            }
+
+            .nav-links a {
+                padding: 10px;
+                font-size: 12px;
+            }
+
+            .about a {
+                padding: 10px;
+                font-size: 12px;
+            }
+
+            .title {
+                font-size: 55px;
+                letter-spacing: 8px;
+            }
+
+            .subtitle {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+
+        <div class="logo">
+            NATURE
+        </div>
+
+        <div class="nav-links">
+            <a href="#">Course 1</a>
+            <a href="#">Course 2</a>
+            <a href="#">Course 3</a>
+            <a href="#">Course 4</a>
+            <a href="#">Course 5</a>
+        </div>
+
+        <div class="about">
+            <a href="#">About Us</a>
+        </div>
+
+    </nav>
+
+    <!-- Hero -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <div class="subtitle">
+                Learn to code with the wisest masters
+            </div>
+
+            <h1 class="title">
+                TREES
+            </h1>
+
+            <a href="#" class="start-btn">
+                START NOW
+            </a>
+
+        </div>
+
+    </section>
+
+</body>
+</html>
